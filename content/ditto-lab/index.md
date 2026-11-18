@@ -38,7 +38,7 @@ My lab focuses on the use and applications of AI methods for general-purpose rob
 
 Our research explores the following themes (<i>click each to expand</i>).
 
-<details><summary style="cursor: pointer;"><em><b>Planning:</b></em> task and motion planning (TAMP), object-level planning, world models, foundation models, agentic AI for robotics.</summary>
+<details><summary style="cursor: pointer;"><em><b>Planning:</b></em> task and motion planning (TAMP), object-level planning, world models, foundation models, agentic robotics.</summary>
 
 <br>
 
@@ -98,9 +98,11 @@ If any of these things sound interesting to you, please continue reading to lear
 
 **Prospective PhD Students:** Note the following instructions.
 1. Apply directly to the [Notre Dame PhD program](https://cse.nd.edu/graduate/phd-in-computer-science-and-engineering/). Please mention my name (David Paulius) as a potential advisor in your application.
-2. Do note that the application deadline is December 15, and make sure you apply to CSE (Computer Science and Engineering).
-3. _Optionally, only after submitting your application_, you may email me a CV and a brief description of your research interests. I would greatly appreciate you mentioning any from above that you have worked on before, I'd love to learn more about you!
-   - If you've worked on robots and/or simulators before, please do let me know which ones!
+2. I plan to reach out to prospective candidates *after* the PhD application deadline (**December 15, 2026**). Please look out for any emails after that; I'd be more than happy to chat with you to discuss potential research directions and determine our research fit.
+3. _Optionally, only after submitting your application_, you may email me a CV and a brief description of your research interests. 
+   - I may not get to reply to all the emails, but please rest assured that I will reach out to you if there is a potential fit. 
+   - I would greatly appreciate you mentioning any from above that you have worked on before, I'd love to learn more about you!
+   - If you've worked on robots and/or simulators before, please do let me know which ones! We'll be building up our lab from scratch!~ 
    - To signal that you've read this entire page and that you are serious about working with me, please include a frog emoji (🐸) in the subject line of your email to pass my email filter.
 
 **Prospective Postdoctoral Researchers:**
