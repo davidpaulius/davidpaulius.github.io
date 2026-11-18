@@ -102,7 +102,7 @@ If any of these things sound interesting to you, please continue reading to lear
 3. _Optionally, only after submitting your application_, you may email me a CV and a brief description of your research interests. 
    - I may not get to reply to all the emails, but please rest assured that I will reach out to you if there is a potential fit. 
    - I would greatly appreciate you mentioning any from above that you have worked on before, I'd love to learn more about you!
-   - If you've worked on robots and/or simulators before, please do let me know which ones! We'll be building up our lab from scratch!~ 
+   - If you've worked on robots and/or simulators before, please do let me know which ones! _We'll be building up our lab from scratch!\~_ 
    - To signal that you've read this entire page and that you are serious about working with me, please include a frog emoji (🐸) in the subject line of your email to pass my email filter.
 
 **Prospective Postdoctoral Researchers:**
