@@ -24,7 +24,7 @@ We are interested in enabling robots to do general-purpose tasks much like we hu
 ---
 
 ![Picture of Robotics@ND in front of the Golden Dome at Notre Dame](/imgs/ditto-lab/robotics_nd.jpg)
-<p style="text-align: center;"><i>Pictured above: Group Photo of <a href="https://robotics.nd.edu/people/" target="_blank">Robotics@ND</a> faculty and students (should be large but folks were missing 🙂; taken in Fall 2026)</i></p>
+<p style="text-align: center;"><i>Pictured above: Group Photo of <a href="https://robotics.nd.edu/people/" target="_blank">Robotics@ND</a> faculty and students (should've been bigger but some folks couldn't make it; taken in Fall 2026)</i></p>
 
 ---
 
@@ -97,13 +97,41 @@ If any of these things sound interesting to you, please continue reading to lear
 ## Joining the Lab 🦾
 
 **Prospective PhD Students:** Note the following instructions.
-1. Apply directly to the [Notre Dame PhD program](https://cse.nd.edu/graduate/phd-in-computer-science-and-engineering/). Please mention my name (David Paulius) as a potential advisor in your application.
-2. I plan to reach out to prospective candidates *after* the PhD application deadline (**December 15, 2026**). Please look out for any emails after that; I'd be more than happy to chat with you to discuss potential research directions and determine our research fit.
-3. _Optionally, only after submitting your application_, you may email me a CV and a brief description of your research interests. 
-   - I may not get to reply to all the emails, but please rest assured that I will reach out to you if there is a potential fit. 
-   - I would greatly appreciate you mentioning any from above that you have worked on before, I'd love to learn more about you!
-   - If you've worked on robots and/or simulators before, please do let me know which ones! _We'll be building up our lab from scratch!\~_ 
-   - To signal that you've read this entire page and that you are serious about working with me, please include a frog emoji (🐸) in the subject line of your email to pass my email filter.
+
+<ol>
+<li>
+<details>
+<summary style="list-style: none; cursor: pointer;"><i>Do you have what it takes to be a PhD student?</i> You must first ask yourself if you meet the following qualifications (click to expand). Note that qualifications marked with an asterisk (*) are desired but not required.</summary>
+<ul>
+  <li>Self-driven and passionate, plus easy to work with and a good team player (<i>teamwork makes the dream work!</i> 🌈)
+  <li>Bachelor's or Master's Degree in robotics, computer science/engineering, electrical engineering, mechanical engineering, or a related field
+  <li>Proficiency in English (both written and spoken)
+  <li>Experience in programming (Python, C++, or other languages compatible with vision, machine learning, and robotic interfaces)
+  <li>Relevant coursework in robotics or AI (linear algebra, probability theory, machine learning, intro to AI, etc.)
+  <li>Experience writing academic papers*
+  <li>Experience working with real-world robotic systems*
+  <li>Familiarity with robotics middleware and software (e.g., ROS, simulation environments like MuJoCo/IsaacSim/CoppeliaSim, multimodal foundation models)\*
+</ul>
+</details>
+
+</li>
+
+<li>If you have any (<i>as many as possible</i> 😬) of the above qualifications, apply directly to the <a href="https://cse.nd.edu/graduate/phd-in-computer-science-and-engineering/" target="_blank">Notre Dame PhD program</a>. Please mention my name (David Paulius) as a potential advisor in your application. Need an application fee waiver? See <a href="https://graduateschool.nd.edu/admissions/application-requirements/application-fee-and-waiver" target="_blank">here</a> for eligibility.</li>
+
+<li>I plan to reach out to prospective candidates <i>after</i> the PhD application deadline (<b>December 15, 2026</b>). Please look out for any emails after that; I'd be more than happy to chat with you to discuss potential research directions and determine our research fit.</li>
+
+<li><i>Optionally, only after submitting your application</i>, you may email me a CV and a brief description of your research interests.
+<ul>
+   <li>I may not get to reply to all the emails, but please rest assured that I will reach out to you if there is a potential fit.</li>
+   <li>If you've worked on robots and/or simulators before, please do let me know which ones! <i>We'll be building up our lab from scratch!~</i></li>
+   <li>Please mention <i>one representative paper (and your role in it)</i> that covers any of the <a href="#research-interests-">research topics above</a>.</li>
+   <li>To signal that you've read this entire page and that you are serious about working with me, please include a frog emoji (🐸) in the subject line of your email to pass my email filter.</li>
+</ul>
+</li>
+
+</ol>
+
+
 
 **Prospective Postdoctoral Researchers:**
 I currently do not have funding for postdocs. _HOWEVER_, Notre Dame offers fellowships that you may be eligible for, such as the [Provost's Postdoctoral Fellowship in Engineering](https://engineering.nd.edu/provosts-postdoctoral-fellowships-in-engineering-program/). If you apply for this fellowship, please contact me, as you must identify me as a primary mentor. I will do my best to help you with your application! 🫡
