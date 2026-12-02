@@ -132,7 +132,6 @@ If any of these things sound interesting to you, please continue reading to lear
 </ol>
 
 
-
 **Prospective Postdoctoral Researchers:**
 I currently do not have funding for postdocs. _HOWEVER_, Notre Dame offers fellowships that you may be eligible for, such as the [Provost's Postdoctoral Fellowship in Engineering](https://engineering.nd.edu/provosts-postdoctoral-fellowships-in-engineering-program/). If you apply for this fellowship, please contact me, as you must identify me as a primary mentor. I will do my best to help you with your application! 🫡
 
@@ -141,3 +140,13 @@ I highly recommend first taking one of my courses if you want to learn about my 
 
 **BSc/MS Students outside of Notre Dame:**
 Opportunities such as [E-SURE](https://academicweb.nd.edu/~skumar5/resources/Summer-Reu-Page/SummerEngineeringREU.html?utm_campaign=redirect&utm_medium=web&utm_source=www3.nd.edu) and [i-SURE](https://ndi-sa.nd.edu/_portal/tds-program-brochure?programid=10096) may be available to you! Read more [here](https://engineering.nd.edu/student-experience/undergraduate-student-experience/research-experiences-for-undergraduates/).
+
+
+---
+
+### Useful Links 🪅
+
+- Robotics @ Notre Dame: https://robotics.nd.edu/
+- Computer Science and Engineering Department: https://cse.nd.edu/
+- CSE PhD Application: https://cse.nd.edu/graduate/phd-in-computer-science-and-engineering/
+- Notre Dame Provost's Postdoctoral Fellowship in Engineering: https://engineering.nd.edu/provosts-postdoctoral-fellowships-in-engineering-program/
