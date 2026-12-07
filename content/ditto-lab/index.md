@@ -144,7 +144,7 @@ Opportunities such as [E-SURE](https://academicweb.nd.edu/~skumar5/resources/Sum
 
 ---
 
-### Useful Links 🪅
+## Useful Links 🪅
 
 - Robotics @ Notre Dame: https://robotics.nd.edu/
 - Computer Science and Engineering Department: https://cse.nd.edu/
