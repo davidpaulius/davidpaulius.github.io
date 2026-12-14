@@ -18,7 +18,7 @@ We are interested in enabling robots to do general-purpose tasks much like we hu
 <div style="background-color: #0c2340ee; color: #ffffffff; padding: 15px; border-left: 10px solid #ae9142ff; border-radius: 4px; text-align: center;">
   <strong>NOTE:</strong> I am recruiting PhD students to work with me at Notre Dame in Fall 2027! Please mention my name in your <a href="https://cse.nd.edu/graduate/phd-in-computer-science-and-engineering/" target="_blank">application</a>.<br>Application deadline: <b>*Dec 15, <span id="year"></span><script>
   document.getElementById('year').textContent = new Date().getFullYear();
-</script>*</b>
+</script>*</b>  (rolling admission until positions are filled) 
 </div>
 
 ---
