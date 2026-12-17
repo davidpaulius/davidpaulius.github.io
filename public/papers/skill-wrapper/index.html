@@ -5,12 +5,12 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>SkillWrapper: Generative Predicate Invention for Skill Abstraction | David Paulius, Ph.D. | Personal Website</title>
+<title>[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning | David Paulius, Ph.D. | Personal Website</title>
 <meta name="keywords" content="abstractions, planning, abstractions, task planning, predicate invention, foundation models, large language models, LLM, robot simulation">
-<meta name="description" content="TL;DR &ndash; This paper introduces SkillWrapper, a system for creating abstract representations of skills using foundation models.">
+<meta name="description" content="TL;DR -- This paper introduces SkillWrapper, a system for autonomously creating abstract representations of skills using foundation models.">
 <meta name="author" content="Ziyi Yang, Benned Hedegaard, Ahmad Jaafar, Yichen Wei, Skye Thompson, Shreyas Sundara Raman, Haotian Fu, Stefanie Tellex, George Konidaris, David Paulius, Naman Shah">
 <link rel="canonical" href="https://davidpaulius.github.io/papers/skill-wrapper/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.7f4c1cf939db01267fd2586cafaf047bd7deb967cfa51cddeb8dc5a2802f80ab.css" integrity="sha256-f0wc&#43;TnbASZ/0lhsr68Ee9feuWfPpRzd643FooAvgKs=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.f14c9f0e47e6b5212974ffc9eeefa46e970309fd83511c75c554a93e52af29c1.css" integrity="sha256-8UyfDkfmtSEpdP/J7u&#43;kbpcDCf2DURx1xVSpPlKvKcE=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://davidpaulius.github.io/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://davidpaulius.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://davidpaulius.github.io/favicon-32x32.png">
@@ -59,13 +59,13 @@
     </style>
 </noscript><meta property="og:url" content="https://davidpaulius.github.io/papers/skill-wrapper/">
   <meta property="og:site_name" content="David Paulius, Ph.D. | Personal Website">
-  <meta property="og:title" content="SkillWrapper: Generative Predicate Invention for Skill Abstraction">
-  <meta property="og:description" content="TL;DR – This paper introduces SkillWrapper, a system for creating abstract representations of skills using foundation models.">
+  <meta property="og:title" content="[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning">
+  <meta property="og:description" content="TL;DR -- This paper introduces SkillWrapper, a system for autonomously creating abstract representations of skills using foundation models.">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="papers">
-    <meta property="article:published_time" content="2025-11-30T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-11-30T00:00:00+00:00">
+    <meta property="article:published_time" content="2026-09-28T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-09-28T00:00:00+00:00">
     <meta property="article:tag" content="Planning">
     <meta property="article:tag" content="Abstractions">
     <meta property="article:tag" content="Task Planning">
@@ -75,8 +75,8 @@
     <meta property="og:image" content="https://davidpaulius.github.io/imgs/skillwrapper.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://davidpaulius.github.io/imgs/skillwrapper.png">
-<meta name="twitter:title" content="SkillWrapper: Generative Predicate Invention for Skill Abstraction">
-<meta name="twitter:description" content="TL;DR &ndash; This paper introduces SkillWrapper, a system for creating abstract representations of skills using foundation models.">
+<meta name="twitter:title" content="[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning">
+<meta name="twitter:description" content="TL;DR -- This paper introduces SkillWrapper, a system for autonomously creating abstract representations of skills using foundation models.">
 
 
 <script type="application/ld+json">
@@ -93,7 +93,7 @@
     {
       "@type": "ListItem",
       "position":  2 ,
-      "name": "SkillWrapper: Generative Predicate Invention for Skill Abstraction",
+      "name": "[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning",
       "item": "https://davidpaulius.github.io/papers/skill-wrapper/"
     }
   ]
@@ -103,17 +103,17 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "SkillWrapper: Generative Predicate Invention for Skill Abstraction",
-  "name": "SkillWrapper: Generative Predicate Invention for Skill Abstraction",
-  "description": "TL;DR \u0026ndash; This paper introduces SkillWrapper, a system for creating abstract representations of skills using foundation models.",
+  "headline": "[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning",
+  "name": "[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning",
+  "description": "TL;DR -- This paper introduces SkillWrapper, a system for autonomously creating abstract representations of skills using foundation models.",
   "keywords": [
     "abstractions", "planning", "abstractions", "task planning", "predicate invention", "foundation models", "large language models", "LLM", "robot simulation"
   ],
-  "articleBody": "Related Links: Website GitHub Repository Paper: arXiv NOTES: This work introduces SkillWrapper: a system for creating abstract representations of skills using foundation models. Unlike related work that assume predefined predicates for skill representations, our system solely relies on a foundation model to propose (or invent) predicates. The foundation model also proposes a set of execution traces from which our system actively collects data for deriving skill abstractions. David Paulius and Naman Shah are joint final authors (equal advising). Citation: Z. Yang, B. Hedegaard, A. Jaafar, Y. Wei, S. Thompson, S. S. Raman, H. Fu, S. Tellex, G. Konidaris, D. Paulius*, and N. Shah*. “SkillWrapper: Generative Predicate Invention for Skill Abstraction.”, arXiv preprint arXiv:2511.18203.\n",
-  "wordCount" : "113",
+  "articleBody": "Related Links: Website GitHub Repository Paper: OpenReview arXiv NOTES: This work introduces SkillWrapper: a system for creating abstract representations of skills using foundation models. Unlike related work that assume predefined predicates for skill representations, our system solely relies on a foundation model to propose (or invent) predicates. The foundation model also proposes a set of execution traces from which our system actively collects data for deriving skill abstractions. David Paulius and Naman Shah are joint final authors (equal advising). Citation: Z. Yang, B. Hedegaard, A. Jaafar, Y. Wei, S. Thompson, S. S. Raman, H. Fu, S. Tellex, G. Konidaris, D. Paulius*, and N. Shah*. (2027) \"SkillWrapper: Generative Predicate Invention for Task-level Robot Planning.\", in Proceedings of the 15th International Conference on Learning Representations (ICLR).\n",
+  "wordCount" : "124",
   "inLanguage": "en",
-  "image":"https://davidpaulius.github.io/imgs/skillwrapper.png","datePublished": "2025-11-30T00:00:00Z",
-  "dateModified": "2025-11-30T00:00:00Z",
+  "image":"https://davidpaulius.github.io/imgs/skillwrapper.png","datePublished": "2026-09-28T00:00:00Z",
+  "dateModified": "2026-09-28T00:00:00Z",
   "author":[{
     "@type": "Person",
     "name": "Ziyi Yang"
@@ -362,10 +362,10 @@
   <header class="post-header">
     
     <h1 class="post-title">
-      SkillWrapper: Generative Predicate Invention for Skill Abstraction
+      [ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning
     </h1>
 
-    <div class="post-meta"><span title='2025-11-30 00:00:00 +0000 UTC'>November 2025</span>&nbsp;·&nbsp;Ziyi Yang, Benned Hedegaard, Ahmad Jaafar, Yichen Wei, Skye Thompson, Shreyas Sundara Raman, Haotian Fu, Stefanie Tellex, George Konidaris, David Paulius, Naman Shah&nbsp;&middot;&nbsp;<a href="https://yzylmc.github.io/skill-wrapper/" rel="noopener noreferrer" target="_blank">Project Website</a>
+    <div class="post-meta"><span title='2026-09-28 00:00:00 +0000 UTC'>September 2026</span>&nbsp;·&nbsp;Ziyi Yang, Benned Hedegaard, Ahmad Jaafar, Yichen Wei, Skye Thompson, Shreyas Sundara Raman, Haotian Fu, Stefanie Tellex, George Konidaris, David Paulius, Naman Shah&nbsp;&middot;&nbsp;<a href="https://yzylmc.github.io/skill-wrapper/" rel="noopener noreferrer" target="_blank">Project Website</a>
 
 </div>
   </header>
@@ -380,6 +380,7 @@
 <li><a href="https://github.com/YzyLmc/skill_wrapper"  target="_blank" >GitHub Repository</a></li>
 <li>Paper:
 <ul>
+<li><a href="vhttps://openreview.net/forum?id=ztMLLxcjLh" >OpenReview</a></li>
 <li><a href="https://arxiv.org/abs/2511.18203"  target="_blank" >arXiv</a></li>
 </ul>
 </li>
@@ -397,7 +398,7 @@
 </ul>
 <hr>
 <h4 id="citation">Citation:</h4>
-<p>Z. Yang, B. Hedegaard, A. Jaafar, Y. Wei, S. Thompson, S. S. Raman, H. Fu, S. Tellex, G. Konidaris, D. Paulius*, and N. Shah*. &ldquo;SkillWrapper: Generative Predicate Invention for Skill Abstraction.&rdquo;, arXiv preprint arXiv:2511.18203.</p>
+<p>Z. Yang, B. Hedegaard, A. Jaafar, Y. Wei, S. Thompson, S. S. Raman, H. Fu, S. Tellex, G. Konidaris, D. Paulius*, and N. Shah*. (2027) &quot;SkillWrapper: Generative Predicate Invention for Task-level Robot Planning.&quot;, in <em>Proceedings of the 15th International Conference on Learning Representations (ICLR)</em>.</p>
 
   </div>
 
@@ -423,7 +424,7 @@
     </main>
     
 <footer class="footer">
-    <span>© 2026 David Paulius</span>
+    <span>© <span id="year"></span> <script> document.getElementById('year').textContent = new Date().getFullYear(); </script> David Paulius</span>
     
     <span> • </span>
     <span>

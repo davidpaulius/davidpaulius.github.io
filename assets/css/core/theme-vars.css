@@ -40,6 +40,7 @@
     --header_background: linear-gradient(to right, var(--dark-blue) 10%, var(--green) 20%, var(--theme) 50%);
 
     /* NOTE: colours for the news section: */
+    --2027: #ff99fa;
     --2026: #ccff99;
     --2025: #ffe499;
     --2024: #99ffd1;
@@ -72,6 +73,7 @@
     /* --entry_background: linear-gradient(0deg, var(--blue), #222222, #222222, #222222); */
 
     /* NOTE: colours for the news section: */
+    --2027: #885286;
     --2026: #2ba32b;
     --2025: #d56a38;
     --2024: #4747d7;

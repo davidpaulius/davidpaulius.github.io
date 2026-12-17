@@ -16,9 +16,7 @@ We are interested in enabling robots to do general-purpose tasks much like we hu
 
 
 <div style="background-color: #0c2340ee; color: #ffffffff; padding: 15px; border-left: 10px solid #ae9142ff; border-radius: 4px; text-align: center;">
-  <strong>NOTE:</strong> I am recruiting PhD students to work with me at Notre Dame in Fall 2027! Please mention my name in your <a href="https://cse.nd.edu/graduate/phd-in-computer-science-and-engineering/" target="_blank">application</a>.<br>Application deadline: <b>*Dec 15, <span id="year"></span><script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-</script>*</b>  (rolling admission until positions are filled) 
+  <strong>NOTE:</strong> I am recruiting PhD students to work with me at Notre Dame in Fall 2027! Please mention my name in your <a href="https://cse.nd.edu/graduate/phd-in-computer-science-and-engineering/" target="_blank">application</a>.<br>Application deadline: <b>*Dec 15, 2026*</b>  (rolling admission until positions are filled) 
 </div>
 
 ---
@@ -125,7 +123,7 @@ If any of these things sound interesting to you, please continue reading to lear
    <li>I may not get to reply to all the emails, but please rest assured that I will reach out to you if there is a potential fit.</li>
    <li>If you've worked on robots and/or simulators before, please do let me know which ones! <i>We'll be building up our lab from scratch!~</i></li>
    <li>Please mention <i>one representative paper (and your role in it)</i> that covers any of the <a href="#research-interests-">research topics above</a>.</li>
-   <li>To signal that you've read this entire page and that you are serious about working with me, please include a frog emoji (🐸) in the subject line of your email to pass my email filter.</li>
+   <li>To signal that you've read this entire page, please include a frog emoji (🐸) in the subject line of your email to pass my email filter.</li>
 </ul>
 </li>
 

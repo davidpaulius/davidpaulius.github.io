@@ -3,7 +3,7 @@ title: "David Paulius, Ph.D. | Personal Website"
 pagination:
   pagerSize: 20
 theme: PaperMod
-copyright: "© 2026 David Paulius"
+copyright: "© <span id=\"year\"></span> <script> document.getElementById(\'year\').textContent = new Date().getFullYear(); </script> David Paulius"
 
 enableInlineShortcodes: true
 enableRobotsTXT: true
@@ -131,16 +131,18 @@ params:
         style: "regular"
 
 markup:
-    goldmark:
-        renderer:
-            unsafe: true
-    highlight:
-        guessSyntax: true
-        style: monokai
-    tableOfContents:
-        endLevel: 2
-        ordered: false
-        startLevel: 2
+  goldmark:
+    extensions: 
+      typographer: false          
+    renderer:
+      unsafe: true
+  highlight:
+    guessSyntax: true
+    style: monokai
+  tableOfContents:
+    endLevel: 3
+    ordered: false
+    startLevel: 2
 
 # max number of characters:
 # * title: 70

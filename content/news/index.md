@@ -50,6 +50,7 @@ disableAnchoredHeadings: false
 }
 
 /* Per-year accent colours that match the existing CSS variables */
+.news-tab-btn[data-year="2027"].active { background: var(--2027); }
 .news-tab-btn[data-year="2026"].active { background: var(--2026); }
 .news-tab-btn[data-year="2025"].active { background: var(--2025); }
 .news-tab-btn[data-year="2024"].active { background: var(--2024); }
@@ -93,6 +94,7 @@ disableAnchoredHeadings: false
 
   <!-- Tab buttons -->
   <div class="news-tab-list" role="tablist" aria-label="News by year">
+    <button class="news-tab-btn" data-year="2027" role="tab" aria-selected="false"  aria-controls="panel-2027" id="tab-2027">2027</button>
     <button class="news-tab-btn active" data-year="2026" role="tab" aria-selected="true"  aria-controls="panel-2026" id="tab-2026">2026</button>
     <button class="news-tab-btn"        data-year="2025" role="tab" aria-selected="false" aria-controls="panel-2025" id="tab-2025">2025</button>
     <button class="news-tab-btn"        data-year="2024" role="tab" aria-selected="false" aria-controls="panel-2024" id="tab-2024">2024</button>
@@ -101,9 +103,31 @@ disableAnchoredHeadings: false
     <button class="news-tab-btn"        data-year="2021" role="tab" aria-selected="false" aria-controls="panel-2021" id="tab-2021">2021 &amp; Earlier</button>
   </div>
 
+  <div class="news-tab-panel" id="panel-2027" role="tabpanel" aria-labelledby="tab-2027">
+    <table>
+        <tr style="vertical-align:top;">
+            <td>
+                <span class="date" style="background:var(--2027)">2027-01-01</span>
+            </td>
+            <td>
+                <span>I officially begin my tenure-track assistant professor position at the <a href="https://www.cse.nd.edu" target="_blank">University of Notre Dame</a>! Truly grateful and hopeful for the journey ahead. ☘️</span>
+            </td>
+        </tr>
+    </table>
+  </div>
+
+
   <!-- 2026 -->
   <div class="news-tab-panel active" id="panel-2026" role="tabpanel" aria-labelledby="tab-2026">
     <table>
+        <tr style="vertical-align:top;">
+            <td>
+                <span class="date" style="background:var(--2026)">2026-12-17</span>
+            </td>
+            <td>
+                <span>Our paper entitled <a href='{{< ref "./papers/ICLR-27.md" >}}"' target="_blank">SkillWrapper: Generative Predicate Invention for Task-level Robot Planning</a> has been accepted to ICLR 2027!</span>
+            </td>
+        </tr>
         <tr style="vertical-align:top;">
             <td>
                 <span class="date" style="background:var(--2026)">2026-09-15</span>
