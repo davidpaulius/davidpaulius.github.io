@@ -1,7 +1,7 @@
 ---
 title: "[IROS-23] Skill Generalization With Verbs"
 date: 2023-10-01
-url: "/papers/IROS23_skill_gen/"
+url: "/papers/skill-gen-verbs/"
 tags: ["deep learning", "options framework", "Markov decision process", "MDP", "articulated objects", "skill generalization", "skill learning"]
 author: ["Rachel Ma", "Lyndon Lam", "Benjamin A. Spiegel", "Aditya Ganeshan", "Roma Patel", "Ben Abbatematteo", "David Paulius", "Stefanie Tellex", "George Konidaris"]
 description: ""

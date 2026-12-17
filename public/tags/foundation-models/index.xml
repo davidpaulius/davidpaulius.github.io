@@ -11,23 +11,23 @@
     <atom:link href="https://davidpaulius.github.io/tags/foundation-models/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning</title>
-      <link>https://davidpaulius.github.io/papers/skill-wrapper/</link>
+      <link>https://davidpaulius.github.io/papers/skill-wrapper-iclr27/</link>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/skill-wrapper/</guid>
+      <guid>https://davidpaulius.github.io/papers/skill-wrapper-iclr27/</guid>
       <description>TL;DR -- This paper introduces SkillWrapper, a system for autonomously creating abstract representations of skills using foundation models.</description>
     </item>
     <item>
       <title>[IROS-24] Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models </title>
-      <link>https://davidpaulius.github.io/papers/IROS24_spatiotemp/</link>
+      <link>https://davidpaulius.github.io/papers/lang2ltl-2/</link>
       <pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/IROS24_spatiotemp/</guid>
+      <guid>https://davidpaulius.github.io/papers/lang2ltl-2/</guid>
       <description>IROS-24</description>
     </item>
     <item>
       <title>[ICRA-24] CAPE: Corrective Actions from Precondition Errors using Large Language Models</title>
-      <link>https://davidpaulius.github.io/papers/cape/</link>
+      <link>https://davidpaulius.github.io/papers/cape-icra24/</link>
       <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/cape/</guid>
+      <guid>https://davidpaulius.github.io/papers/cape-icra24/</guid>
       <description>TL;DR -- In this paper, we introduce CAPE: an approach to correct errors encountered during robot plan execution. We exploit the ability of large language models to generate high-level plans and to reason about causes of errors.</description>
     </item>
   </channel>

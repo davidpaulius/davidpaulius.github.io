@@ -1,7 +1,7 @@
 ---
 title: "[ICRA-24] CAPE: Corrective Actions from Precondition Errors using Large Language Models"
 date: 2024-01-01
-url: "/papers/cape/"
+url: "/papers/cape-icra24/"
 tags: ["task planning", "large language models", "LLM", "plan recovery", "few-shot planning", "foundation models"]
 author: ["Shreyas Sundara Raman", "Vanya Cohen", "Ifrah Idrees", "Eric Rosen", "Ray Mooney", "Stefanie Tellex", "David Paulius"]
 description: ""

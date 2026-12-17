@@ -11,9 +11,9 @@
     <atom:link href="https://davidpaulius.github.io/tags/plan-recovery/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[ICRA-24] CAPE: Corrective Actions from Precondition Errors using Large Language Models</title>
-      <link>https://davidpaulius.github.io/papers/cape/</link>
+      <link>https://davidpaulius.github.io/papers/cape-icra24/</link>
       <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/cape/</guid>
+      <guid>https://davidpaulius.github.io/papers/cape-icra24/</guid>
       <description>TL;DR -- In this paper, we introduce CAPE: an approach to correct errors encountered during robot plan execution. We exploit the ability of large language models to generate high-level plans and to reason about causes of errors.</description>
     </item>
   </channel>

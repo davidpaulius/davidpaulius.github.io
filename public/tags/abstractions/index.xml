@@ -11,16 +11,16 @@
     <atom:link href="https://davidpaulius.github.io/tags/abstractions/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning</title>
-      <link>https://davidpaulius.github.io/papers/skill-wrapper/</link>
+      <link>https://davidpaulius.github.io/papers/skill-wrapper-iclr27/</link>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/skill-wrapper/</guid>
+      <guid>https://davidpaulius.github.io/papers/skill-wrapper-iclr27/</guid>
       <description>TL;DR -- This paper introduces SkillWrapper, a system for autonomously creating abstract representations of skills using foundation models.</description>
     </item>
     <item>
       <title>[CoRL-WS-22] Object-Level Planning and Abstraction</title>
-      <link>https://davidpaulius.github.io/papers/olp_bluesky/</link>
+      <link>https://davidpaulius.github.io/papers/olp_bluesky-corl22/</link>
       <pubDate>Wed, 14 Dec 2022 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/olp_bluesky/</guid>
+      <guid>https://davidpaulius.github.io/papers/olp_bluesky-corl22/</guid>
       <description>TL;DR -- This workshop paper (specifically, a blue-sky submission) introduces the importance of object-level planning and representation as an additional layer on top of task and motion planning. I present several benefits of using object-level planning for long-term use in robotics.</description>
     </item>
     <item>

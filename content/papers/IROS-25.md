@@ -1,7 +1,7 @@
 ---
 title: "[IROS-25] Least Commitment Planning for the Object Scouting Problem"
 date: 2025-10-19
-url: "/papers/spop_iros25/"
+url: "/papers/scouting-pop/"
 tags: ["least commitment planning", "object scouting", "LOMDP", "locally observable Markov decision process", "robot simulation"]
 author: ["Max Merlin", "Ziyi Yang", "George Konidaris", "David Paulius"]
 description: ""

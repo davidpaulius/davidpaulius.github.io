@@ -11,16 +11,16 @@
     <atom:link href="https://davidpaulius.github.io/papers/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning</title>
-      <link>https://davidpaulius.github.io/papers/skill-wrapper/</link>
+      <link>https://davidpaulius.github.io/papers/skill-wrapper-iclr27/</link>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/skill-wrapper/</guid>
+      <guid>https://davidpaulius.github.io/papers/skill-wrapper-iclr27/</guid>
       <description>TL;DR -- This paper introduces SkillWrapper, a system for autonomously creating abstract representations of skills using foundation models.</description>
     </item>
     <item>
       <title>[IROS-25] Least Commitment Planning for the Object Scouting Problem</title>
-      <link>https://davidpaulius.github.io/papers/spop_iros25/</link>
+      <link>https://davidpaulius.github.io/papers/scouting-pop/</link>
       <pubDate>Sun, 19 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/spop_iros25/</guid>
+      <guid>https://davidpaulius.github.io/papers/scouting-pop/</guid>
       <description>TL;DR -- This paper introduces a new planning framework for object scouting called the Scouting Partial-Order Planner, which exploits partial order and regression planning to plan around gaps in knowledge the robot may have about the existence, location, and state of relevant objects in its environment.</description>
     </item>
     <item>
@@ -32,23 +32,23 @@
     </item>
     <item>
       <title>[IROS-24] Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models </title>
-      <link>https://davidpaulius.github.io/papers/IROS24_spatiotemp/</link>
+      <link>https://davidpaulius.github.io/papers/lang2ltl-2/</link>
       <pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/IROS24_spatiotemp/</guid>
+      <guid>https://davidpaulius.github.io/papers/lang2ltl-2/</guid>
       <description>IROS-24</description>
     </item>
     <item>
       <title>[ICRA-24] CAPE: Corrective Actions from Precondition Errors using Large Language Models</title>
-      <link>https://davidpaulius.github.io/papers/cape/</link>
+      <link>https://davidpaulius.github.io/papers/cape-icra24/</link>
       <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/cape/</guid>
+      <guid>https://davidpaulius.github.io/papers/cape-icra24/</guid>
       <description>TL;DR -- In this paper, we introduce CAPE: an approach to correct errors encountered during robot plan execution. We exploit the ability of large language models to generate high-level plans and to reason about causes of errors.</description>
     </item>
     <item>
       <title>[IROS-23] Skill Generalization With Verbs</title>
-      <link>https://davidpaulius.github.io/papers/IROS23_skill_gen/</link>
+      <link>https://davidpaulius.github.io/papers/skill-gen-verbs/</link>
       <pubDate>Sun, 01 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/IROS23_skill_gen/</guid>
+      <guid>https://davidpaulius.github.io/papers/skill-gen-verbs/</guid>
       <description>TL;DR -- This paper introduces a deep learning-based method for learning about the effects of verbs -- more specifically, looking at initiation and termination conditions as with Markov Decision Processes (MDPs).</description>
     </item>
     <item>
@@ -60,16 +60,16 @@
     </item>
     <item>
       <title>[CoRL-WS-22] Object-Level Planning and Abstraction</title>
-      <link>https://davidpaulius.github.io/papers/olp_bluesky/</link>
+      <link>https://davidpaulius.github.io/papers/olp_bluesky-corl22/</link>
       <pubDate>Wed, 14 Dec 2022 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/olp_bluesky/</guid>
+      <guid>https://davidpaulius.github.io/papers/olp_bluesky-corl22/</guid>
       <description>TL;DR -- This workshop paper (specifically, a blue-sky submission) introduces the importance of object-level planning and representation as an additional layer on top of task and motion planning. I present several benefits of using object-level planning for long-term use in robotics.</description>
     </item>
     <item>
       <title>[CASE-22] Robot Learning of Assembly Tasks from Non-expert Demonstrations using Functional Object-Oriented Network</title>
-      <link>https://davidpaulius.github.io/papers/foon_assembly/</link>
+      <link>https://davidpaulius.github.io/papers/foon4assembly-case22/</link>
       <pubDate>Fri, 15 Jul 2022 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/foon_assembly/</guid>
+      <guid>https://davidpaulius.github.io/papers/foon4assembly-case22/</guid>
       <description>TL;DR -- This was a collaboration with Clemson University&#39;s Yunyi Jia and Yi Chen, who were interested in using FOONs for representing assembly tasks. They successfully utilized and adapted a FOON to robotic assembly execution.</description>
     </item>
     <item>
@@ -81,37 +81,37 @@
     </item>
     <item>
       <title>[ICRA-21] Task Planning with a Weighted Functional Object-Oriented Network</title>
-      <link>https://davidpaulius.github.io/papers/foon_cobot/</link>
+      <link>https://davidpaulius.github.io/papers/foon_cobot-icra21/</link>
       <pubDate>Sat, 01 May 2021 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/foon_cobot/</guid>
+      <guid>https://davidpaulius.github.io/papers/foon_cobot-icra21/</guid>
       <description>TL;DR -- In this paper, we attempt to execute task plan sequences extracted from FOONs. Since these sequences may contain actions that are not executable by a robot, we introduce a human assistant in planning, and the robot and assistant work together to solve the task.</description>
     </item>
     <item>
       <title>[ICPR-21] Developing Motion Code Embedding for Action Recognition in Videos</title>
-      <link>https://davidpaulius.github.io/papers/motion_codes_ICPR20/</link>
+      <link>https://davidpaulius.github.io/papers/motion_taxonomy-icpr21/</link>
       <pubDate>Sun, 10 Jan 2021 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/motion_codes_ICPR20/</guid>
+      <guid>https://davidpaulius.github.io/papers/motion_taxonomy-icpr21/</guid>
       <description>TL;DR -- This work uses the features from the motion taxonomy to improve action recognition on egocentric videos from the EPIC-KITCHENS dataset. This is done by integrating motion code detection for action sequences.</description>
     </item>
     <item>
       <title>[IROS-20] Estimating Motion Codes from Demonstration Videos</title>
-      <link>https://davidpaulius.github.io/papers/motion_codes_IROS20/</link>
+      <link>https://davidpaulius.github.io/papers/motion_taxonomy-iros20/</link>
       <pubDate>Sat, 24 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/motion_codes_IROS20/</guid>
+      <guid>https://davidpaulius.github.io/papers/motion_taxonomy-iros20/</guid>
       <description>TL;DR -- In this work, we showed how motion codes (which can be constructed using the motion taxonomy proposed in our RSS 2020 paper) can be used to improve action recognition with deep neural networks.</description>
     </item>
     <item>
       <title>[RSS-20] A Motion Taxonomy for Manipulation Embedding</title>
-      <link>https://davidpaulius.github.io/papers/motion_codes_RSS20/</link>
+      <link>https://davidpaulius.github.io/papers/motion_taxonomy/</link>
       <pubDate>Wed, 15 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/motion_codes_RSS20/</guid>
+      <guid>https://davidpaulius.github.io/papers/motion_taxonomy/</guid>
       <description>TL;DR -- In this work, we introduce new changes to the features of the motion taxonomy and show how action verbs encoded as motion codes better capture differences between them than conventional word embedding (as word2vec).</description>
     </item>
     <item>
       <title>[IROS-19] Manipulation Motion Taxonomy and Coding for Robots</title>
-      <link>https://davidpaulius.github.io/papers/motion_codes_IROS19/</link>
+      <link>https://davidpaulius.github.io/papers/motion_taxonomy-iros19/</link>
       <pubDate>Sun, 03 Nov 2019 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/motion_codes_IROS19/</guid>
+      <guid>https://davidpaulius.github.io/papers/motion_taxonomy-iros19/</guid>
       <description>TL;DR -- This paper introduces the motion taxonomy, a collection of robot-relevant features that are better suited for verb or action embedding than conventional word embedding. Motion codes are constructed per verb using the taxonomy. In this work, we show that motion codes assigned to verbs are closely related to one another based on force and trajectory data.</description>
     </item>
     <item>
@@ -123,23 +123,23 @@
     </item>
     <item>
       <title>[TMM-18] Long Activity Video Understanding using Functional Object-Oriented Network</title>
-      <link>https://davidpaulius.github.io/papers/foon_video_understanding/</link>
+      <link>https://davidpaulius.github.io/papers/foon-video_understanding/</link>
       <pubDate>Wed, 05 Dec 2018 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/foon_video_understanding/</guid>
+      <guid>https://davidpaulius.github.io/papers/foon-video_understanding/</guid>
       <description>TL;DR -- This work leverages functional object-oriented networks and deep learning for video understanding. In addition, with the deep network framework, we jointly recognize object and action types, which can then be used for constructing new FOON structures.</description>
     </item>
     <item>
       <title>[ICRA-18] Functional Object-Oriented Network: Construction &amp; Expansion</title>
-      <link>https://davidpaulius.github.io/papers/foon_gen_exp/</link>
+      <link>https://davidpaulius.github.io/papers/foon_expansion-icra18/</link>
       <pubDate>Tue, 01 May 2018 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/foon_gen_exp/</guid>
+      <guid>https://davidpaulius.github.io/papers/foon_expansion-icra18/</guid>
       <description>TL;DR -- In this paper, we explore methods in natural language processing (NLP) -- specifically semantic similarity -- for expanding or generalizing knowledge contained in a FOON. This alleviates the need for demonstrating and annotating graphs by other means.</description>
     </item>
     <item>
       <title>[IROS-16] Functional Object-Oriented Network for Manipulation Learning</title>
-      <link>https://davidpaulius.github.io/papers/foon_intro/</link>
+      <link>https://davidpaulius.github.io/papers/foon_intro-iros16/</link>
       <pubDate>Sat, 15 Oct 2016 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/foon_intro/</guid>
+      <guid>https://davidpaulius.github.io/papers/foon_intro-iros16/</guid>
       <description>TL;DR -- This was the very first paper on FOON: the functional object-oriented network. Here, we introduced what they are and how they can be used for task planning. They are advantageous for their flexibility and human interpretability.</description>
     </item>
   </channel>

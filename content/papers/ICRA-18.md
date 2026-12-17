@@ -1,7 +1,7 @@
 ---
 title: "[ICRA-18] Functional Object-Oriented Network: Construction & Expansion"
 date: 2018-05-01
-url: "/papers/foon_gen_exp/"
+url: "/papers/foon_expansion-icra18/"
 tags: ["task planning", "human-robot collaboration", "cobots", "functional object-oriented networks", "FOON", "semantic similarity", "natural language processing"]
 author: ["David Paulius", "Ahmad Babaeian Jelodar", "Yu Sun"]
 description: ""

@@ -1,7 +1,7 @@
 ---
 title: "[RSS-20] A Motion Taxonomy for Manipulation Embedding"
 date: 2020-07-15
-url: "/papers/motion_codes_RSS20/"
+url: "/papers/motion_taxonomy/"
 tags: ["motion taxonomy", "motion codes", "word embedding", "learning from demonstration", "action recognition"]
 author: ["David Paulius", "Nicholas Eales", "Yu Sun"]
 description: ""

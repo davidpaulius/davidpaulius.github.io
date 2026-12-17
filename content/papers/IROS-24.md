@@ -1,7 +1,7 @@
 ---
 title: "[IROS-24] Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models "
 date: 2024-09-01
-url: "/papers/IROS24_spatiotemp/"
+url: "/papers/lang2ltl-2/"
 tags: ["linear temporal logic", "LTL", "spatiotemporal grounding", "natural language", "foundation models", "vision-language models", "VLM", "large language models", "LLM", "word embedding", "language grounding", "grounding"]
 author: ["Jason Xinyu Liu", "Ankit Shah", "George Konidaris", "Stefanie Tellex", "David Paulius"]
 description: "IROS-24"

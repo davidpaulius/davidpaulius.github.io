@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://davidpaulius.github.io/papers/skill-wrapper/</loc>
+    <loc>https://davidpaulius.github.io/papers/skill-wrapper-iclr27/</loc>
     <lastmod>2026-09-28T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/abstractions/</loc>
@@ -53,7 +53,7 @@
     <loc>https://davidpaulius.github.io/blog/faculty-job-search/</loc>
     <lastmod>2025-12-31T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/spop_iros25/</loc>
+    <loc>https://davidpaulius.github.io/papers/scouting-pop/</loc>
     <lastmod>2025-10-19T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/least-commitment-planning/</loc>
@@ -83,7 +83,7 @@
     <loc>https://davidpaulius.github.io/tags/task-and-motion-planning/</loc>
     <lastmod>2025-05-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/IROS24_spatiotemp/</loc>
+    <loc>https://davidpaulius.github.io/papers/lang2ltl-2/</loc>
     <lastmod>2024-09-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/grounding/</loc>
@@ -113,7 +113,7 @@
     <loc>https://davidpaulius.github.io/tags/word-embedding/</loc>
     <lastmod>2024-09-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/cape/</loc>
+    <loc>https://davidpaulius.github.io/papers/cape-icra24/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/few-shot-planning/</loc>
@@ -122,7 +122,7 @@
     <loc>https://davidpaulius.github.io/tags/plan-recovery/</loc>
     <lastmod>2024-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/IROS23_skill_gen/</loc>
+    <loc>https://davidpaulius.github.io/papers/skill-gen-verbs/</loc>
     <lastmod>2023-10-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/articulated-objects/</loc>
@@ -155,13 +155,13 @@
     <loc>https://davidpaulius.github.io/tags/functional-object-oriented-networks/</loc>
     <lastmod>2023-06-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/olp_bluesky/</loc>
+    <loc>https://davidpaulius.github.io/papers/olp_bluesky-corl22/</loc>
     <lastmod>2022-12-14T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/object-level-representations/</loc>
     <lastmod>2022-12-14T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/foon_assembly/</loc>
+    <loc>https://davidpaulius.github.io/papers/foon4assembly-case22/</loc>
     <lastmod>2022-07-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/papers/foon_tree_retrieval/</loc>
@@ -191,7 +191,7 @@
     <loc>https://davidpaulius.github.io/tags/tum/</loc>
     <lastmod>2021-11-15T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/foon_cobot/</loc>
+    <loc>https://davidpaulius.github.io/papers/foon_cobot-icra21/</loc>
     <lastmod>2021-05-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/cobots/</loc>
@@ -209,7 +209,7 @@
     <loc>https://davidpaulius.github.io/tags/human-robot-interaction/</loc>
     <lastmod>2021-05-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/motion_codes_ICPR20/</loc>
+    <loc>https://davidpaulius.github.io/papers/motion_taxonomy-icpr21/</loc>
     <lastmod>2021-01-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/action-recognition/</loc>
@@ -224,10 +224,10 @@
     <loc>https://davidpaulius.github.io/tags/video-understanding/</loc>
     <lastmod>2021-01-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/motion_codes_IROS20/</loc>
+    <loc>https://davidpaulius.github.io/papers/motion_taxonomy-iros20/</loc>
     <lastmod>2020-10-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/motion_codes_RSS20/</loc>
+    <loc>https://davidpaulius.github.io/papers/motion_taxonomy/</loc>
     <lastmod>2020-07-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/%23phdone/</loc>
@@ -239,7 +239,7 @@
     <loc>https://davidpaulius.github.io/tags/phd/</loc>
     <lastmod>2020-05-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/motion_codes_IROS19/</loc>
+    <loc>https://davidpaulius.github.io/papers/motion_taxonomy-iros19/</loc>
     <lastmod>2019-11-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/papers/survey_kr/</loc>
@@ -251,16 +251,16 @@
     <loc>https://davidpaulius.github.io/tags/survey/</loc>
     <lastmod>2019-08-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/foon_video_understanding/</loc>
+    <loc>https://davidpaulius.github.io/papers/foon-video_understanding/</loc>
     <lastmod>2018-12-05T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/foon_gen_exp/</loc>
+    <loc>https://davidpaulius.github.io/papers/foon_expansion-icra18/</loc>
     <lastmod>2018-05-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/tags/natural-language-processing/</loc>
     <lastmod>2018-05-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://davidpaulius.github.io/papers/foon_intro/</loc>
+    <loc>https://davidpaulius.github.io/papers/foon_intro-iros16/</loc>
     <lastmod>2016-10-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://davidpaulius.github.io/etcetera/about_me/</loc>

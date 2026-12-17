@@ -1,7 +1,7 @@
 ---
 title: "[ICRA-21] Task Planning with a Weighted Functional Object-Oriented Network"
 date: 2021-05-01
-url: "/papers/foon_cobot/"
+url: "/papers/foon_cobot-icra21/"
 tags: ["task planning", "human-robot collaboration","cobots", "functional object-oriented networks", "FOON", "human-robot interaction", "HRI", "HRC"]
 author: ["David Paulius", "Kelvin Sheng Pei Dong", "Yu Sun"]
 description: ""

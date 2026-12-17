@@ -1,7 +1,7 @@
 ---
 title: "[ICPR-21] Developing Motion Code Embedding for Action Recognition in Videos"
 date: 2021-01-10
-url: "/papers/motion_codes_ICPR20/"
+url: "/papers/motion_taxonomy-icpr21/"
 tags: ["motion taxonomy", "motion codes", "action recognition", "video understanding"]
 author: ["Maxat Alibayev", "David Paulius", "Yu Sun"]
 description: ""

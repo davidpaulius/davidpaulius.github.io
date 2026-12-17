@@ -1,7 +1,7 @@
 ---
 title: "[IROS-16] Functional Object-Oriented Network for Manipulation Learning"
 date: 2016-10-15
-url: "/papers/foon_intro/"
+url: "/papers/foon_intro-iros16/"
 tags: ["task planning", "functional object-oriented networks", "FOON"]
 author: ["David Paulius", "Yongqiang Huang", "Roger Milton", "William David Buchanan", "Jeanine Sam", "Yu Sun"]
 description: ""

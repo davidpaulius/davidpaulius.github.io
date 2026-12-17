@@ -1,7 +1,7 @@
 ---
 title: "[CoRL-WS-22] Object-Level Planning and Abstraction"
 date: 2022-12-14
-url: /papers/olp_bluesky/
+url: /papers/olp_bluesky-corl22/
 tags: ["object-level planning", "task and motion planning", "TAMP", "object-level representations", "task planning", "abstractions"]
 author: ["David Paulius"]
 description: ""

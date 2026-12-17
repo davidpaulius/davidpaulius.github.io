@@ -100,12 +100,20 @@ hideSummary: false
 
   <!-- Likes -->
   <div class="news-tab-panel active" id="panel-likes" role="tabpanel" aria-labelledby="tab-likes">
-  <ul>
-    <li>
-        <span>I am a <b>huge</b> fan of the <a href="https://en.wikipedia.org/wiki/Fire_Emblem" target="_blank">Fire Emblem</a> (FE) video game series. My website's favicon is the <a href="https://fireemblem.fandom.com/wiki/Crest" target="_blank">Crest of Riegan</a> from the Fire Emblem: Three Houses game (<a href="https://www.merriam-webster.com/slang/iykyk" target="_blank">IYKYK</a>).</span>
-    </li>
-    <li>
-        <span>I also enjoy other series like <a href="https://en.wikipedia.org/wiki/Final_Fantasy" target="_blank">Final Fantasy</a> [I've beat 1-6, 8, 13, 15, and Tactics Advance (1 & 2); 7 (OG and remakes) is WIP], <a href="https://en.wikipedia.org/wiki/Pok%C3%A9mon" target="_blank">Pokémon</a> [in addition to console games, I love Pokémon Go], and <a href="https://en.wikipedia.org/wiki/Ace_Attorney" target="_blank">Ace Attorney</a>. I also enjoy games like Sudoku and Chess (unrated). I don't play games as often as I used to, but I still enjoy them casually.</span>
+    <ul>
+        <li>
+            I dabble in some gaming. I don't play games as often as I used to, but I still enjoy them casually.
+            <ul>
+        <li>
+            I am a <b>huge</b> fan of the <a href="https://en.wikipedia.org/wiki/Fire_Emblem" target="_blank">Fire Emblem</a> series. My website's favicon is the <a href="https://fireemblemwiki.org/wiki/Crests#Riegan" target="_blank">Crest of Riegan</a> from <a href="https://fireemblemwiki.org/wiki/Fire_Emblem:_Three_Houses" target="_blank">Three Houses (FE16)</a> [Golden Deer ftw – <a href="https://www.merriam-webster.com/slang/iykyk" target="_blank">IYKYK</a>]. I've played 6-11, 13, 16, and 18 (in due time). My favourites are <a href="https://fireemblemwiki.org/wiki/Fire_Emblem:_Path_of_Radiance" target="_blank">Path of Radiance</a> and <a href="https://fireemblemwiki.org/wiki/Fire_Emblem:_Radiant_Dawn" target="_blank">Radiant Dawn</a> (FE9 and FE10), <a href="https://fireemblemwiki.org/wiki/Fire_Emblem:_The_Blazing_Blade" target="_blank">The Blazing Blade</a> (FE7) and FE16.</span>
+        </li>
+        <li>
+            I also enjoy other series like <a href="https://en.wikipedia.org/wiki/Final_Fantasy" target="_blank">Final Fantasy</a> [I've beat 1-6, 8, 13, 15, and Tactics Advance (1 & 2); 7 (OG and remakes) is WIP], <a href="https://en.wikipedia.org/wiki/Pok%C3%A9mon" target="_blank">Pokémon</a> [in addition to console games, I love Pokémon Go], and <a href="https://en.wikipedia.org/wiki/Ace_Attorney" target="_blank">Ace Attorney</a>.</span>
+        </li>
+        <li>
+            I also enjoy games like Sudoku, Chess (unrated), and Wordle.
+        </li>
+    </ul>
     </li>
     <li>
         <span>I love comedy shows, such as:</span>
@@ -277,8 +285,13 @@ hideSummary: false
             "https://lh3.googleusercontent.com/pw/AIL4fc_uXFLz4eFd63llDgPmPSWjtd9s3n55kTH_TXhSWVHMNkrXgzKEgH3KhPspmtdPqVZN2NlpNa63Vg3ByQdue-A1Pfog0C0pwfl37CkpNgiY1UAHzdco=w1920-h1080",
             "https://lh3.googleusercontent.com/pw/AIL4fc8V_O_zQUaOfKp8MQXDtxx_OcXjWnNLAnFXGIZiY-1ewB8Dfc3iybS4jjhPlVWATYIiWwJLbY3mJS3nLDLLub-gPbLg25-OxkO2coFqxiL0txF5Bfoq=w1920-h1080",
             "https://lh3.googleusercontent.com/pw/AIL4fc_Py_gBU_QlNr7Tbm4VcrVQz3Jk4Vpzrup0MfgJ-Hwctw5qp7Mfq2GV8Ruuyyxq6HVOw-fSaOsN9L7OOagFJa6z-Dhj2ja1dgpRi5--DzYhcY-3Luax=w1920-h1080",
-            "https://lh3.googleusercontent.com/pw/AIL4fc_XasmIrqid9R50Lcw31ngikZogBqzf3Rp5picNaeOZ_dQ3WUjK_I-fSwgGXisy_xlcehZEi792nfSXy-6sAGbnksyJ_0BiLMxJuZz7l1UIYL7keb7K=w1920-h1080",
-            "https://lh3.googleusercontent.com/pw/AIL4fc9WQ_1Dircu9WlVMYq4xBeLgr6u3IFEyjAO366pW6zbM-Rg414tfXDMAZ23JpJyH-W2bSwZ_aEDIushnxpbqpDafWk91f0oR7gCEaasJ_-BHT8XcO9_=w1920-h1080"
+            "https://lh3.googleusercontent.com/pw/AIL4fc9WQ_1Dircu9WlVMYq4xBeLgr6u3IFEyjAO366pW6zbM-Rg414tfXDMAZ23JpJyH-W2bSwZ_aEDIushnxpbqpDafWk91f0oR7gCEaasJ_-BHT8XcO9_=w1920-h1080",
+            "https://lh3.googleusercontent.com/pw/AP1GczME8KDR6usqJm7j4oD-SGbQGFm3YGM4IuSVBgOdUfnoF06DPCD8sAcjcMktYz0Iqrizpcj9f6FkqXTQcSjx-cyGhp2GMz7Q7wmgMpNjQXoimhIjLpGH1UYOBSZR1JK2rP7byLe6RvpldodvE5Patpfx9A",
+            "https://lh3.googleusercontent.com/pw/AP1GczPyF2lLD3LrDip3DVxuiz9zaU3Oq7luJ5peiqhxj6rTA0iVWNpVnZ9B_wYMpWahZcce-n1uhg2E_eVSs38lWfIz3kP66dpoFdt793Vbnmcs3mIpaYOAC0iTXha97ouk0Yc4RjSPm1zX_1yswDW34hyGMw=w1920-h1080",
+            "https://lh3.googleusercontent.com/pw/AP1GczP0DN3zxTvWTrAz2EW2t6zAPWfme5BwEJjShjIIZYrq2g7w0fYgTW_5Kyo_133UGvgx_dm4jbJG6KmqDFtBj_ejW_lyAytCWZDRe-Y8ZQkBaejvv-Hh08TB_33q6jnBBAL-enM8A7oqnAxB6nAeBMYL2w",
+            "https://lh3.googleusercontent.com/pw/AP1GczP3TLrnBM2ttom-nsr4Kfr99OwZLUeFLZwrhnYlB0JrCnymZmfIgoABoJVHQAN9d_VmbV8_ASawchw5P-2Gp1qTrV0MWG_WsRonMcwkUVc8yg3HL1KwmaJTanNGCs1xzFFQqXN1liVOTbah9gXWAOCmtw",
+            "https://lh3.googleusercontent.com/pw/AP1GczPuSbqGyevQD6Vo3LMZk49s0aZVlM37FKVQZ1TjvNOinu488KKiE4I4oZ3sLheE3olOdDeIsYtoHDC7dwATm8Upx6Nuq4tG1JTbbAEcsBs613Yk8v8jgskDlZRtEnYFftbl7zcbYpiQPACHcu0CrPNB3w",
+            "https://lh3.googleusercontent.com/pw/AP1GczOQzghdnZvHuRX8l44zxVbC1AmdsQP6dbm230xrng-HWja7-V4ccCq5Igw_uhHMcFIKiXuIHyvSp_unIPwv9wZMoF_m-V27RD4pOAXwFjSkmvTilzrkRKiXPTjSm6CCByNhNln6_NpIkRZkFzfvkRckRQ",
         ];
         //
         /* ── Shuffle ── */

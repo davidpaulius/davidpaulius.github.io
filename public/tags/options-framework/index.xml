@@ -11,9 +11,9 @@
     <atom:link href="https://davidpaulius.github.io/tags/options-framework/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[IROS-23] Skill Generalization With Verbs</title>
-      <link>https://davidpaulius.github.io/papers/IROS23_skill_gen/</link>
+      <link>https://davidpaulius.github.io/papers/skill-gen-verbs/</link>
       <pubDate>Sun, 01 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>https://davidpaulius.github.io/papers/IROS23_skill_gen/</guid>
+      <guid>https://davidpaulius.github.io/papers/skill-gen-verbs/</guid>
       <description>TL;DR -- This paper introduces a deep learning-based method for learning about the effects of verbs -- more specifically, looking at initiation and termination conditions as with Markov Decision Processes (MDPs).</description>
     </item>
   </channel>

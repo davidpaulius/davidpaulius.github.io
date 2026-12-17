@@ -125,7 +125,7 @@ disableAnchoredHeadings: false
                 <span class="date" style="background:var(--2026)">2026-12-17</span>
             </td>
             <td>
-                <span>Our paper entitled <a href='{{< ref "./papers/ICLR-27.md" >}}"' target="_blank">SkillWrapper: Generative Predicate Invention for Task-level Robot Planning</a> has been accepted to ICLR 2027!</span>
+                <span>Our paper entitled <a href='{{< ref "./papers/ICLR-27.md" >}}' target="_blank">SkillWrapper: Generative Predicate Invention for Task-level Robot Planning</a> has been accepted to ICLR 2027!</span>
             </td>
         </tr>
         <tr style="vertical-align:top;">
@@ -240,7 +240,7 @@ disableAnchoredHeadings: false
                     <li><a href="https://dyalab.mines.edu/2025/icra-workshop/16.pdf" target="_blank">SkillWrapper: Autonomously Learning Interpretable Skill Abstractions with Foundation Models</a> was presented at the <a href="https://rss25-roboreps.github.io/" target="_blank">RSS Workshop on Learned Robot Representations (RoboReps)</a>!
                     </li>
                     <li>
-                    <a href='{{< ref "./papers/IROS-24.md" >}}"' target="_blank">Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models</a> and <a href='{{< ref "./papers/ICRA-25.md" >}}"' target="_blank">Bootstrapping Object-level Planning with Large Language Models</a> were presented at the <a href="https://sites.google.com/brown.edu/fm4roboplan/home?authuser=0" target="_blank">RSS Workshop on Robot Planning in the Era of Foundation Models (FM4RoboPlan)</a>!
+                    <a href='{{< ref "./papers/IROS-24.md" >}}' target="_blank">Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models</a> and <a href='{{< ref "ICRA-25.md" >}}' target="_blank">Bootstrapping Object-level Planning with Large Language Models</a> were presented at the <a href="https://sites.google.com/brown.edu/fm4roboplan/home?authuser=0" target="_blank">RSS Workshop on Robot Planning in the Era of Foundation Models (FM4RoboPlan)</a>!
                     </li>
                 </ul>
                 </span>
@@ -251,7 +251,7 @@ disableAnchoredHeadings: false
                 <span class="date" style="background:var(--2025)">2025-06-15</span>
             </td>
             <td>
-                <span>Our paper entitled <a href='{{< ref "./papers/IROS-25.md" >}}"' target="_blank">Least Commitment Planning for the Object Scouting Problem</a> has been accepted to IROS 2025!
+                <span>Our paper entitled <a href='{{< ref "./papers/IROS-25.md" >}}' target="_blank">Least Commitment Planning for the Object Scouting Problem</a> has been accepted to IROS 2025!
                 <ul style="margin-bottom:0px"><li>This paper expands our <a href="https://openreview.net/forum?id=t3mtZQqwNS" target="_blank">workshop paper</a> submitted to the LEAP workshop at CoRL 2024.</li></ul></span>
             </td>
         </tr>
@@ -262,7 +262,7 @@ disableAnchoredHeadings: false
             <td>
                 <span> I attended ICRA 2025 in Atlanta, GA, USA!
                 <ul style="margin-bottom:0px">
-                    <li>I attended the <a href="https://dyalab.mines.edu/2025/icra-workshop/" target="_blank">ICRA 2025 Workshop on the Language and Semantics of Task and Motion Planning</a>, where we presented our recent work on <a href='{{< ref "./papers/ICRA-25.md" >}}"' target="_blank">language models for object-level planning</a> and <a href="https://dyalab.mines.edu/2025/icra-workshop/16.pdf" target="_blank">SkillWrapper</a>!</li>
+                    <li>I attended the <a href="https://dyalab.mines.edu/2025/icra-workshop/" target="_blank">ICRA 2025 Workshop on the Language and Semantics of Task and Motion Planning</a>, where we presented our recent work on <a href='{{< ref "./papers/ICRA-25.md" >}}' target="_blank">language models for object-level planning</a> and <a href="https://dyalab.mines.edu/2025/icra-workshop/16.pdf" target="_blank">SkillWrapper</a>!</li>
                     <li><a href="https://dyalab.mines.edu/2025/icra-workshop/16.pdf" target="_blank">SkillWrapper: Autonomously Learning Interpretable Skill Abstractions with Foundation Models</a> received the <b>Best Poster Award</b> (sponsored by Symbotic Inc.) at the ICRA 2025 TAMP workshop!
                     </li>
                 </ul>
@@ -306,7 +306,7 @@ disableAnchoredHeadings: false
                 <span class="date" style="background:var(--2025)">2025-01-27</span>
             </td>
             <td>
-                <span>Our paper entitled <a href='{{< ref "./papers/ICRA-25.md" >}}"' target="_blank">Bootstrapping Object-level Planning with Large Language Models</a> has been accepted to ICRA 2025!
+                <span>Our paper entitled <a href='{{< ref "./papers/ICRA-25.md" >}}' target="_blank">Bootstrapping Object-level Planning with Large Language Models</a> has been accepted to ICRA 2025!
                 <ul style="margin-bottom:0px"><li>This paper will be featured at several upcoming workshops (<a href="https://llmforplanning.github.io/" target="_blank">LM4Plan 2025</a> and <a href="https://aair-lab.github.io/genplan25/" target="_blank">GenPlan 2025</a>).</li></ul></span>
             </td>
         </tr>
@@ -329,7 +329,7 @@ disableAnchoredHeadings: false
                 <span class="date" style="background:var(--2024)">2024-09-01</span>
             </td>
             <td>
-                <span>Our paper entitled <a href='{{< ref "./papers/IROS-24.md" >}}"' target="_blank">Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models</a> has been accepted to IROS 2024!
+                <span>Our paper entitled <a href='{{< ref "./papers/IROS-24.md" >}}' target="_blank">Lang2LTL-2: Grounding Spatiotemporal Navigation Commands Using Large Language and Vision-Language Models</a> has been accepted to IROS 2024!
                 <ul style="margin-bottom:0px"><li>This paper will be featured at several upcoming workshops (<a href="https://semrob.github.io/" target="_blank">SemRob 2024</a>, <a href="https://sites.google.com/view/aaai-ur-rad-symposium/home" target="_blank">URAD 2024</a>, <a href="https://leap-workshop.github.io/" target="_blank">LEAP 2024</a>, <a href="https://aair-lab.github.io/genplan25/" target="_blank">GenPlan 2025</a>).</li></ul></span>
             </td>
         </tr>
@@ -362,7 +362,7 @@ disableAnchoredHeadings: false
                 <span class="date" style="background:var(--2024)">2024-05-13</span>
             </td>
             <td>
-                <span>I attended IROS 2024 in Yokohama, Japan! In addition to <a href='{{< ref "./papers/ICRA-24.md" >}}"' target="_blank">CAPE</a>, I presented our paper entitled <a href="https://davidpaulius.github.io/foon-lhpe" target="_blank">Long-Horizon Planning and Execution with FOONs</a>.</span>
+                <span>I attended IROS 2024 in Yokohama, Japan! In addition to <a href='{{< ref "./papers/ICRA-24.md" >}}' target="_blank">CAPE</a>, I presented our paper entitled <a href="https://davidpaulius.github.io/foon-lhpe" target="_blank">Long-Horizon Planning and Execution with FOONs</a>.</span>
             </td>
         </tr>
         <tr style="vertical-align:top;">
@@ -394,7 +394,7 @@ disableAnchoredHeadings: false
                 <span class="date" style="background:var(--2024)">2024-01-30</span>
             </td>
             <td>
-                <span>Our paper entitled <a href='{{< ref "./papers/ICRA-24.md" >}}"' target="_blank">CAPE: Corrective Actions from Preconditions Errors using Large Language Models</a> has been accepted to ICRA 2024!</span>
+                <span>Our paper entitled <a href='{{< ref "./papers/ICRA-24.md" >}}' target="_blank">CAPE: Corrective Actions from Preconditions Errors using Large Language Models</a> has been accepted to ICRA 2024!</span>
             </td>
         </tr>
     </table>

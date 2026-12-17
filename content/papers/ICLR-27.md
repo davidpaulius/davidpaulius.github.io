@@ -1,7 +1,7 @@
 ---
 title: "[ICLR-27] SkillWrapper: Generative Predicate Invention for Task-level Robot Planning"
 date: 2026-09-28
-url: "/papers/skill-wrapper/"
+url: "/papers/skill-wrapper-iclr27/"
 tags: ["abstractions", "planning", "abstractions", "task planning", "predicate invention", "foundation models", "large language models", "LLM", "robot simulation"]
 author: ["Ziyi Yang", "Benned Hedegaard", "Ahmad Jaafar", "Yichen Wei", "Skye Thompson", "Shreyas Sundara Raman", "Haotian Fu", "Stefanie Tellex", "George Konidaris", "David Paulius", "Naman Shah"]
 description: ""
